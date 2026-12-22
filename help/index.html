@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Spiked: Get Help &amp; Report</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="logo" href="/">spiked</a>
+      <nav>
+        <a href="/help/" class="active">Report</a>
+        <a href="/about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="urgent">
+      <h2>Feeling unwell right now?</h2>
+      <ul>
+        <li><strong>Call 911</strong> if you or someone else is in danger, very drowsy or struggling to breathe.</li>
+        <li>Tell a friend or staff member and stay with someone you trust.</li>
+        <li>Don't leave with a stranger and don't drive.</li>
+        <li>Get tested as soon as you can. Most drugs only show up for 12–72 hours.</li>
+      </ul>
+      <a class="btn" href="tel:911">Call 911</a>
+    </section>
+
+    <div id="formcard">
+      <h1>Report anonymously</h1>
+      <p class="lead">No name, email or account. No cookies or tracking. About a minute.</p>
+      <p class="hint">On a shared phone or computer? Open this page in a private window.</p>
+
+      <form id="report" method="post" action="/help/" autocomplete="off">
+        <label for="venue">Bar or club</label>
+        <input type="text" id="venue" name="venue" list="known" required autocomplete="off" spellcheck="false" autocapitalize="words" placeholder="Start typing the name">
+        <datalist id="known"></datalist>
+
+        <fieldset>
+          <legend>Borough</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="borough" value="Manhattan" required> Manhattan</label>
+            <label class="chip"><input type="radio" name="borough" value="Brooklyn"> Brooklyn</label>
+            <label class="chip"><input type="radio" name="borough" value="Queens"> Queens</label>
+            <label class="chip"><input type="radio" name="borough" value="Bronx"> Bronx</label>
+            <label class="chip"><input type="radio" name="borough" value="Staten Island"> Staten Island</label>
+            <label class="chip"><input type="radio" name="borough" value="Outside NYC"> Outside NYC</label>
+          </div>
+        </fieldset>
+
+        <label for="hood">Neighborhood or cross streets <span class="hint">Optional. Helps us put it on the map.</span></label>
+        <input type="text" id="hood" name="hood" autocomplete="off" spellcheck="false" autocapitalize="words" placeholder="e.g. Williamsburg, or Bedford &amp; N 7th">
+
+        <label for="month">Month it happened</label>
+        <input type="month" id="month" name="month" required>
+
+        <fieldset>
+          <legend>Who was spiked?</legend>
+          <div class="chips">
+            <label class="chip"><input type="radio" name="who" value="me" required> Me</label>
+            <label class="chip"><input type="radio" name="who" value="friend"> Someone I was with</label>
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>How do you think it happened?</legend>
+          <label class="choice"><input type="radio" name="type" value="drink" required> Something added to a drink</label>
+          <label class="choice"><input type="radio" name="type" value="needle"> Needle / injection</label>
+          <label class="choice"><input type="radio" name="type" value="unsure"> Not sure</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>What happened after?</legend>
+          <label class="choice"><input type="radio" name="outcome" value="symptoms" required> Felt drugged or unwell</label>
+          <label class="choice"><input type="radio" name="outcome" value="hospital"> Went to a hospital or urgent care</label>
+          <label class="choice"><input type="radio" name="outcome" value="tested-positive"> A test found a drug</label>
+          <label class="choice"><input type="radio" name="outcome" value="unspecified"> Rather not say</label>
+        </fieldset>
+
+        <label for="details">Anything else? <span class="hint">Optional. Only our moderators read this; it is never published. Leave out names, dates and anything that could identify you.</span></label>
+        <textarea id="details" name="details" maxlength="1000" autocomplete="off" spellcheck="false"></textarea>
+
+        <button class="btn btn-wide" type="submit">Submit report</button>
+        <p class="note" id="status" role="status" aria-live="polite"></p>
+      </form>
+    </div>
+
+    <div class="thanks" id="thanks">
+      <h1>Thank you.</h1>
+      <p class="lead">Your report helps keep others safe. If you're still feeling unwell, please get medical help.</p>
+      <a class="btn" href="/">See the data</a>
+    </div>
+  </main>
+
+  <footer>
+    <div class="wrap">Spiked never asks who you are. Close this tab when you're done and nothing is left behind.</div>
+  </footer>
+
+  <script src="/data.js"></script>
+  <script src="/help/help.js"></script>
+</body>
+</html>

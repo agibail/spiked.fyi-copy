@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <title>Spiked</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <a class="logo" href="/">spiked</a>
+      <nav>
+        <a href="/help/">Report</a>
+        <a href="/about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <h1>Know where drinks are being spiked.</h1>
+    <p class="lead">Anonymous reports of drink spiking at bars and clubs, shared so everyone can go out safer.</p>
+    <a class="btn" href="/help/">Report anonymously</a>
+
+    <h2>Where it's happening</h2>
+    <div class="filters" id="filters"></div>
+    <div class="map">
+      <canvas id="map" tabindex="0" role="img" aria-label="3D map of New York City. Each reported venue rises as a mountain; taller peaks have more reports. The same data is listed below."></canvas>
+      <div class="tip" id="tip" hidden></div>
+      <div class="zoom">
+        <button type="button" id="zoom-in" aria-label="Zoom in">+</button>
+        <button type="button" id="zoom-out" aria-label="Zoom out">−</button>
+      </div>
+      <div class="legend">
+        <span><i class="spike"></i>Reported venue</span>
+        <span><i class="spike hot"></i>Notorious (3+ reports)</span>
+        <span class="drag">Drag to turn · taller peak = more reports</span>
+      </div>
+    </div>
+
+    <h2>Notorious bars</h2>
+    <p class="sub">Venues with three or more separate reports. Tap one to find it on the map.</p>
+    <ol class="notorious" id="notorious"></ol>
+
+    <h2>All reported venues</h2>
+    <div id="venues"></div>
+    <p class="note">Reports are anonymous and unverified. Only totals are published, and a venue appears once it has at least two separate reports. Preview: all venues and numbers are fictional placeholder data.</p>
+  </main>
+
+  <footer>
+    <div class="wrap">If you think you've been spiked, get somewhere safe and seek medical help.</div>
+  </footer>
+
+  <script src="/data.js"></script>
+  <script src="/map.js"></script>
+  <script src="/app.js"></script>
+</body>
+</html>

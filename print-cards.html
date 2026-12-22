@@ -1,0 +1,210 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Feeling Unwell Cards</title>
+  <style>
+    /* Print sheet: ten 3.5 x 2 in business cards on letter paper. Print at 100% scale, no margins,
+       then cut along the marks. Cards touch, so a slightly-off cut still lands on yellow. */
+    @page { size: letter; margin: 0; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: #fff; color: #000; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .sheet { position: relative; width: 8.5in; height: 11in; margin: 0 auto; background: #fff; overflow: hidden; }
+    /* Yellow runs 1/16 in past the outer cut lines (bleed). */
+    .bleed { position: absolute; left: calc(0.75in - 0.0625in); top: calc(0.5in - 0.0625in); width: calc(7in + 0.125in); height: calc(10in + 0.125in); background: #ffc51c; }
+    .grid { position: absolute; left: 0.75in; top: 0.5in; display: grid; grid-template-columns: repeat(2, 3.5in); grid-template-rows: repeat(5, 2in); }
+    .v, .h { position: absolute; display: block; background: #000; }
+    .v { width: 0.5pt; height: 0.3in; margin-left: -0.25pt; }
+    .h { height: 0.5pt; width: 0.5in; margin-top: -0.25pt; }
+
+    .card {
+      width: 3.5in; height: 2in; padding: 0.16in 0.16in 0.16in 0.18in;
+      display: flex; align-items: center; gap: 0.12in; background: #ffc51c;
+    }
+    .text { flex: 1; min-width: 0; }
+    h1 { font-size: 19px; font-weight: 900; letter-spacing: -0.02em; line-height: 1; margin: 0 0 0.1in; }
+    .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.08in; }
+    .steps li { display: flex; align-items: center; gap: 0.08in; font-size: 11.5px; font-weight: 700; line-height: 1.25; }
+    .steps b {
+      flex: none; width: 0.24in; height: 0.24in; border-radius: 50%;
+      background: #000; color: #ffc51c; display: grid; place-items: center; font-size: 12px; font-weight: 900;
+    }
+    .qr { flex: none; display: flex; flex-direction: column; align-items: center; gap: 0.03in; padding-left: 0.12in; border-left: 1.5px solid #000; }
+    .qr img { width: 0.95in; height: 0.95in; display: block; }
+    .qr strong { font-size: 10px; font-weight: 800; }
+    .qr small { font-size: 8px; font-weight: 600; }
+    /* No orphans. */
+    h1 { text-wrap: balance; }
+    .steps span { text-wrap: pretty; }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <div class="bleed"></div>
+    <div class="grid">
+      <div class="card">
+        <div class="text">
+          <h1>Feeling unwell?</h1>
+          <ol class="steps">
+            <li><b>1</b><span>Tell a friend you trust and stay with&nbsp;them.</span></li>
+            <li><b>2</b><span>Go to the nearest hospital and ask for a drug&nbsp;test.</span></li>
+          </ol>
+        </div>
+        <div class="qr">
+          <img src="/qr.svg" alt="QR code linking to spiked.fyi/help">
+          <strong>spiked.fyi/help</strong>
+          <small>Report anonymously</small>
+        </div>
+      </div>
+      <div class="card">
+        <div class="text">
+          <h1>Feeling unwell?</h1>
+          <ol class="steps">
+            <li><b>1</b><span>Tell a friend you trust and stay with&nbsp;them.</span></li>
+            <li><b>2</b><span>Go to the nearest hospital and ask for a drug&nbsp;test.</span></li>
+          </ol>
+        </div>
+        <div class="qr">
+          <img src="/qr.svg" alt="QR code linking to spiked.fyi/help">
+          <strong>spiked.fyi/help</strong>
+          <small>Report anonymously</small>
+        </div>
+      </div>
+      <div class="card">
+        <div class="text">
+          <h1>Feeling unwell?</h1>
+          <ol class="steps">
+            <li><b>1</b><span>Tell a friend you trust and stay with&nbsp;them.</span></li>
+            <li><b>2</b><span>Go to the nearest hospital and ask for a drug&nbsp;test.</span></li>
+          </ol>
+        </div>
+        <div class="qr">
+          <img src="/qr.svg" alt="QR code linking to spiked.fyi/help">
+          <strong>spiked.fyi/help</strong>
+          <small>Report anonymously</small>
+        </div>
+      </div>
+      <div class="card">
+        <div class="text">
+          <h1>Feeling unwell?</h1>
+          <ol class="steps">
+            <li><b>1</b><span>Tell a friend you trust and stay with&nbsp;them.</span></li>
+            <li><b>2</b><span>Go to the nearest hospital and ask for a drug&nbsp;test.</span></li>
+          </ol>
+        </div>
+        <div class="qr">
+          <img src="/qr.svg" alt="QR code linking to spiked.fyi/help">
+          <strong>spiked.fyi/help</strong>
+          <small>Report anonymously</small>
+        </div>
+      </div>
+      <div class="card">
+        <div class="text">
+          <h1>Feeling unwell?</h1>
+          <ol class="steps">
+            <li><b>1</b><span>Tell a friend you trust and stay with&nbsp;them.</span></li>
+            <li><b>2</b><span>Go to the nearest hospital and ask for a drug&nbsp;test.</span></li>
+          </ol>
+        </div>
+        <div class="qr">
+          <img src="/qr.svg" alt="QR code linking to spiked.fyi/help">
+          <strong>spiked.fyi/help</strong>
+          <small>Report anonymously</small>
+        </div>
+      </div>
+      <div class="card">
+        <div class="text">
+          <h1>Feeling unwell?</h1>
+          <ol class="steps">
+            <li><b>1</b><span>Tell a friend you trust and stay with&nbsp;them.</span></li>
+            <li><b>2</b><span>Go to the nearest hospital and ask for a drug&nbsp;test.</span></li>
+          </ol>
+        </div>
+        <div class="qr">
+          <img src="/qr.svg" alt="QR code linking to spiked.fyi/help">
+          <strong>spiked.fyi/help</strong>
+          <small>Report anonymously</small>
+        </div>
+      </div>
+      <div class="card">
+        <div class="text">
+          <h1>Feeling unwell?</h1>
+          <ol class="steps">
+            <li><b>1</b><span>Tell a friend you trust and stay with&nbsp;them.</span></li>
+            <li><b>2</b><span>Go to the nearest hospital and ask for a drug&nbsp;test.</span></li>
+          </ol>
+        </div>
+        <div class="qr">
+          <img src="/qr.svg" alt="QR code linking to spiked.fyi/help">
+          <strong>spiked.fyi/help</strong>
+          <small>Report anonymously</small>
+        </div>
+      </div>
+      <div class="card">
+        <div class="text">
+          <h1>Feeling unwell?</h1>
+          <ol class="steps">
+            <li><b>1</b><span>Tell a friend you trust and stay with&nbsp;them.</span></li>
+            <li><b>2</b><span>Go to the nearest hospital and ask for a drug&nbsp;test.</span></li>
+          </ol>
+        </div>
+        <div class="qr">
+          <img src="/qr.svg" alt="QR code linking to spiked.fyi/help">
+          <strong>spiked.fyi/help</strong>
+          <small>Report anonymously</small>
+        </div>
+      </div>
+      <div class="card">
+        <div class="text">
+          <h1>Feeling unwell?</h1>
+          <ol class="steps">
+            <li><b>1</b><span>Tell a friend you trust and stay with&nbsp;them.</span></li>
+            <li><b>2</b><span>Go to the nearest hospital and ask for a drug&nbsp;test.</span></li>
+          </ol>
+        </div>
+        <div class="qr">
+          <img src="/qr.svg" alt="QR code linking to spiked.fyi/help">
+          <strong>spiked.fyi/help</strong>
+          <small>Report anonymously</small>
+        </div>
+      </div>
+      <div class="card">
+        <div class="text">
+          <h1>Feeling unwell?</h1>
+          <ol class="steps">
+            <li><b>1</b><span>Tell a friend you trust and stay with&nbsp;them.</span></li>
+            <li><b>2</b><span>Go to the nearest hospital and ask for a drug&nbsp;test.</span></li>
+          </ol>
+        </div>
+        <div class="qr">
+          <img src="/qr.svg" alt="QR code linking to spiked.fyi/help">
+          <strong>spiked.fyi/help</strong>
+          <small>Report anonymously</small>
+        </div>
+      </div>
+    </div>
+    <i class="v" style="left:0.75in; top:0.1in"></i>
+    <i class="v" style="left:0.75in; top:10.6in"></i>
+    <i class="v" style="left:4.25in; top:0.1in"></i>
+    <i class="v" style="left:4.25in; top:10.6in"></i>
+    <i class="v" style="left:7.75in; top:0.1in"></i>
+    <i class="v" style="left:7.75in; top:10.6in"></i>
+    <i class="h" style="top:0.5in; left:0.1in"></i>
+    <i class="h" style="top:0.5in; left:7.9in"></i>
+    <i class="h" style="top:2.5in; left:0.1in"></i>
+    <i class="h" style="top:2.5in; left:7.9in"></i>
+    <i class="h" style="top:4.5in; left:0.1in"></i>
+    <i class="h" style="top:4.5in; left:7.9in"></i>
+    <i class="h" style="top:6.5in; left:0.1in"></i>
+    <i class="h" style="top:6.5in; left:7.9in"></i>
+    <i class="h" style="top:8.5in; left:0.1in"></i>
+    <i class="h" style="top:8.5in; left:7.9in"></i>
+    <i class="h" style="top:10.5in; left:0.1in"></i>
+    <i class="h" style="top:10.5in; left:7.9in"></i>
+  </div>
+</body>
+</html>

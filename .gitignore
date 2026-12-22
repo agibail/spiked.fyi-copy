@@ -1,0 +1,4 @@
+# Report database. Never commit it.
+.data/
+# Process documentation for coursework. Names the school in v3, so never publish it.
+_process/

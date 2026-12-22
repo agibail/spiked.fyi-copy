@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Feeling Unwell Card</title>
+  <style>
+    /* Printable 7in x 3.5in card (stickers, mirrors, table tents). Print with no margins. */
+    @page { size: 7in 3.5in; margin: 0; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: #ffc51c; color: #000; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .card {
+      width: 7in; height: 3.5in; margin: 0 auto; padding: 0.3in;
+      display: flex; align-items: center; gap: 0.3in;
+      border: 5px solid #000; border-radius: 22px; background: #ffc51c;
+    }
+    .text { flex: 1; }
+    h1 { font-size: 40px; font-weight: 900; letter-spacing: -0.03em; line-height: 1; margin: 0 0 0.2in; }
+    .steps { list-style: none; margin: 0; padding: 0; display: grid; gap: 0.16in; }
+    .steps li { display: flex; align-items: center; gap: 0.16in; font-size: 21px; font-weight: 700; line-height: 1.25; }
+    .steps b {
+      flex: none; width: 0.48in; height: 0.48in; border-radius: 50%;
+      background: #000; color: #ffc51c; display: grid; place-items: center; font-size: 22px; font-weight: 900;
+    }
+    .qr { flex: none; display: flex; flex-direction: column; align-items: center; gap: 0.06in; padding-left: 0.3in; border-left: 3px solid #000; }
+    .qr img { width: 1.5in; height: 1.5in; display: block; }
+    .qr span { font-size: 15px; font-weight: 800; }
+    .qr small { font-size: 12px; font-weight: 600; }
+    /* No orphans: headings balance their lines, other text never ends on a lone word. */
+    h1, h2, .sub { text-wrap: balance; }
+    li, p, .credit, small { text-wrap: pretty; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <div class="text">
+      <h1>Feeling unwell?</h1>
+      <ol class="steps">
+        <li><b>1</b> Tell a friend you trust and stay with&nbsp;them.</li>
+        <li><b>2</b> Go to the nearest hospital and ask for a drug&nbsp;test.</li>
+      </ol>
+    </div>
+    <div class="qr">
+      <img src="/qr.svg" alt="QR code linking to spiked.fyi/help">
+      <span>spiked.fyi/help</span>
+      <small>Report anonymously</small>
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "spikked",
+      "runtimeExecutable": "/Users/abigailvelazco/.local/node/bin/node",
+      "runtimeArgs": ["server.js"],
+      "port": 8417
+    }
+  ]
+}

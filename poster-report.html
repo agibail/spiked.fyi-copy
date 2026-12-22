@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="referrer" content="no-referrer">
+  <meta name="robots" content="noindex">
+  <title>Spiked Report Poster</title>
+  <style>
+    /* Printable poster without the "Feeling unwell?" box (see poster.html for the full one). Letter, no margins. */
+    @page { size: letter; margin: 0; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; background: #ffc51c; color: #000; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; }
+    body { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+    .poster {
+      max-width: 8.5in; height: 11in; margin: 0 auto; padding: 0.55in 0.6in;
+      display: flex; flex-direction: column; align-items: center; text-align: center;
+    }
+    .main { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; }
+    h1 { font-size: 100px; line-height: 1; letter-spacing: -0.04em; margin: 0 0 0.25in; margin-left: -0.3in; margin-right: -0.3in; white-space: nowrap; }
+    .sub { font-size: 26px; font-weight: 600; margin: 0 0 0.45in; max-width: 7.3in; }
+    .qr { width: 2.4in; height: 2.4in; }
+    .url { font-size: 34px; font-weight: 800; margin: 0.2in 0 0.3in; }
+    .points { font-size: 20px; font-weight: 600; line-height: 1.5; margin: 0; padding: 0; list-style: none; }
+    .credit { font-size: 18px; font-weight: 600; }
+    /* No orphans: headings balance their lines, other text never ends on a lone word. */
+    h1, h2, .sub { text-wrap: balance; }
+    li, p, .credit, small { text-wrap: pretty; }
+  </style>
+</head>
+<body>
+  <div class="poster">
+    <div class="main">
+      <h1>Were you roofied?</h1>
+      <p class="sub">Report it anonymously and help keep others&nbsp;safe.</p>
+      <img class="qr" src="/qr.svg" alt="QR code linking to spiked.fyi/help">
+      <div class="url">spiked.fyi/help</div>
+      <ul class="points">
+        <li>No name. No email. No&nbsp;tracking.</li>
+      </ul>
+    </div>
+    <div class="credit">I am an artist invested in bars being held accountable to be&nbsp;safe.</div>
+  </div>
+</body>
+</html>
